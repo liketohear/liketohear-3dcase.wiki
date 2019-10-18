@@ -8,4 +8,9 @@ The hardware setup is basically the same like for the [hearingaid-prototype](htt
 
 We recommend to take this alpha-version with some adaption of size and shape so that sockets and plugs fit into it. 
 
-The box is made of 3 parts: Shell, cover and mount layer. 
+The box is made of 3 parts: Shell, cover and mount layer. See different views below.
+
+![liketohear 3d case](https://user-images.githubusercontent.com/40722995/67105956-146ebc00-f1ca-11e9-9126-3f9a70fd8d5f.jpg)
+![liketohear 3d case](https://user-images.githubusercontent.com/40722995/67105958-15075280-f1ca-11e9-8811-261f322cbf4c.jpg)
+![liketohear 3d case](https://user-images.githubusercontent.com/40722995/67106485-053c3e00-f1cb-11e9-8492-01392d0040e1.jpg)
+
