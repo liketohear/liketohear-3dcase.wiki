@@ -1,6 +1,6 @@
 # Welcome to the liketohear-3dcase wiki!
 
-## The stl-case is in alpha state, it needs adaptions. 
+## The design of the case is in alpha state, it needs adaptions. 
 
 We provide the stl-files for the liketohear-box as developed for the field research of the citizen science project "Hear How Like To Hear" at Fraunhofer IDMT Oldenburg. 
 
