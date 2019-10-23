@@ -1,1 +1,2 @@
 - The files are made in SolidWorks and need to be converted into a more interchangeable format like stl, 3ds, obj
+- The case is designed for a small powerbank inside the case. As we had to change the powerbank into a bigger one, the case needs adaption so that the powersupply can be plugged from outside. 
