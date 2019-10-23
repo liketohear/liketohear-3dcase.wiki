@@ -2,7 +2,7 @@
 
 ## The design of the case is in alpha state, it needs adaptions. 
 
-We provide the stl-files for the liketohear-box as developed for the field research of the citizen science project "Hear How Like To Hear" at Fraunhofer IDMT Oldenburg. 
+We provide the 3d files for the liketohear-box as developed for the field research of the citizen science project "Hear How Like To Hear" at Fraunhofer IDMT Oldenburg. 
 
 The hardware setup is basically the same like for the [hearingaid-prototype](https://github.com/m-r-s/hearingaid-prototype/wiki). For the compact setup of the liketohear box we unsoldered the sockets of the interfaces. We do NOT recommend to do the same and unsolder the sockets as this may cause many following bugs.  
 
