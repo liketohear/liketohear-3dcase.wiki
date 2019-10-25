@@ -1,5 +1,5 @@
-- Adaption of design:
-The case is designed for a small powerbank inside the case. We had to change the powerbank into a more powerful and bigger one, the case needs adaption eg the powersupply can be plugged from outside. Space for powerbank inside the box is not necessary any more.
-- Description of assembly
-- Exploded-view drawing
-- Port to interactive online-platform to make the design adaptable for other purposes
+1. Adaption of design:
+The case is designed for a small powerbank inside the case. We had to change the powerbank into a more powerful and bigger one, the case needs adaption eg the power supply can be plugged from outside. Space for powerbank inside the box is not necessary any more.
+1. Description of assembly
+1. Exploded-view drawing
+1. Port to interactive online-platform to make the design easy adaptable for other purposes
