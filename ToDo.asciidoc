@@ -3,3 +3,4 @@ The case is designed for a small powerbank inside the case. We had to change the
 1. Description of assembly
 1. Exploded-view drawing
 1. Port to interactive online-platform to make the design easy adaptable for other purposes
+1. Hint of howto of 3d print for newbies
