@@ -1,1 +1,5 @@
-- The case is designed for a small powerbank inside the case. As we had to change the powerbank into a bigger one, the case needs adaption eg that the powersupply can be plugged from outside. 
+- Adaption of design:
+The case is designed for a small powerbank inside the case. As we had to change the powerbank into a bigger one, the case needs adaption eg the powersupply can be plugged from outside. Space for powerbank inside the box is not necessary any more.
+- Description of assembly
+- Exploded-view drawing
+- Port to interactive online-platform for re-use of design for other purposes
